@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#09121a">
+<title>Planet Caldera</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff652c' d='M0 0l12 10 4-9 4 9L32 0l-4 17-12 14L4 17Z'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<div id="world" hidden><canvas id="view"></canvas><canvas id="fx"></canvas></div>
+<section id="menu">
+ <div id="art"></div><div id="shade"></div><canvas id="cinders"></canvas>
+ <main>
+  <h1 aria-label="Planet Caldera">
+   <svg viewBox="0 0 622 191" aria-hidden="true" id="brand">
+    <defs>
+     <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#fff7db"/><stop offset=".74" stop-color="#ffe4b6"/><stop offset="1" stop-color="#ffb461"/></linearGradient>
+     <path id="word" fill-rule="evenodd" d="M17 47H81V81H54V72H34L30 77V144H54V133H81V157L66 173H1V65Z M100 47H152L168 173H137L135 149H115L112 173H84Z M118 123H133L126 72Z M175 47H206V146H236L240 173H175Z M246 47H308L326 65V155L307 173H246Z M277 73V146H290L295 141V78L290 73Z M335 47H403V74H366V95H398V121H366V146H405V173H335Z M414 47H478L493 63V110L479 124L499 173H465L450 129H445V173H414Z M445 73V104H458L463 99V78L458 73Z M517 47H570L587 173H555L552 149H531L528 173H498Z M534 123H550L543 72Z"/>
+     <mask id="chips"><rect width="622" height="191" fill="white"/><path id="speck" fill="#000"/></mask>
+    </defs>
+    <g transform="translate(17 4) skewX(-5)">
+     <g fill="#ff712e">
+      <path d="M0 14H121L118 17H0ZM459 14H585V17H456Z M128 10H136L130 21H122Z M140 10H148L142 21H134Z M442 10H450L444 21H436Z M454 10H462L456 21H448Z"/>
+      <path fill-rule="evenodd" d="M164 2H190L195 7V19L190 24H173V30H164Z M173 9V17H185L186 16V10L185 9Z M211 2H220V23H239V30H211Z M260 2H274L287 30H277L275 25H259L257 30H247Z M262 19H272L267 8Z M300 2H309L324 18V2H333V30H324L309 14V30H300Z M351 2H380V9H360V13H378V19H360V23H380V30H351Z M394 2H427V10H415V30H406V10H394Z"/>
+     </g>
+     <use href="#word" y="6" fill="#a83716"/>
+     <use href="#word" fill="url(#stone)" mask="url(#chips)"/>
+    </g>
+   </svg>
+  </h1>
+  <p id="story"></p>
+  <div class="commands"><button class="primary" id="start"></button><button class="secondary" id="guide"></button></div>
+ </main>
+ <div id="studio"><svg viewBox="0 0 40 35" aria-hidden="true"><path fill="#ff6c32" d="M0 2l12 9 8-11 8 11 12-9-4 16-9 10 1-9-8 15-8-15 1 9-9-10Z"/><path fill="#0c1119" d="M6 12l10 4 1 4-7-3Zm28 0-10 4-1 4 7-3Z"/></svg> JOLLY CHUBBY STUDIO</div>
+ <div id="record" hidden></div>
+</section>
+<section id="hud" hidden>
+ <div id="status"><div class="lifeIcon"></div><div class="lifePanel"><div class="row"><b id="lifeLabel"></b><span id="lifeValue"></span></div><div class="bar"><div id="lifeFill"></div></div></div></div>
+ <div id="tracker"><div id="waveLabel"></div><div id="pips"></div></div>
+ <div id="score"></div>
+ <div id="boss" hidden><div id="bossName"></div><div class="bar"><div id="bossFill"></div></div></div>
+ <div id="notice" role="status"></div>
+ <div id="tips"></div>
+ <div id="keys"></div>
+ <div id="stick"><div id="nub"></div></div>
+ <div id="powers"></div>
+</section>
+<nav id="tools"><button id="lang"></button><button id="sound"></button><button id="full"></button><button id="pause" hidden></button></nav>
+<div id="scrim" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+<div id="loading" hidden></div>
+<script>/*THREE*/</script>
+<script>
+const MODEL=/*JOINTS*/;
+/*SOURCES*/
+</script>
+<!--NOTICES-->
+</body></html>
